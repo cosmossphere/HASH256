@@ -1,0 +1,5 @@
+tar -xzf hash256-miner.tar.gz && cd hash256-miner
+npm install
+cp .env.example .env
+# Edit .env: set HASH_RPC_URL and HASH_PRIVATE_KEY
+node src/cli.js mine
